@@ -1,11 +1,8 @@
-Welcome to the 1C.Icy-Tower wiki!
 Group 1C Regular Meetings
 
 **22.02.2018** 
                - System architecture is discussed. MVC is decided.
-
                - UML diagram is drawn and decomposition into subsystems are done.
-
                - Distibution of roles are done for the Design Report.
 
 **28.02.2018** 
