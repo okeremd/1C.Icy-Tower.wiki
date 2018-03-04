@@ -16,4 +16,7 @@ Group 1C Regular Meetings
 
                - Deficiencies in the Design Report is completed, and the last editings are done.
 
- 
+**03.03.2018**
+               - Last touches made for the Design Report.
+
+               - **Design Report First Iteration is submitted.**
